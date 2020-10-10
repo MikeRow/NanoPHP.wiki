@@ -239,8 +239,8 @@ NanoTool::private2public($private_key);
 <pre>
 Arguments:
 (z-base-32_string) [1-51] $string
-(char)             [1]    $leading_character , default '1' , '1'/'3'
-(z-base-32_char)   [1]    $filling_character , default '1'
+(string)           [1]    $leading_character , default '1' , '1'/'3'
+(z-base-32_string) [1]    $filling_character , default '1'
 </pre>
 <pre>
 Return:
