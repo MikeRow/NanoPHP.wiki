@@ -236,9 +236,9 @@ NanoTool::private2public($private_key);
 
 <pre>
 Arguments:
-(string) $string                          , z-base-32 symbols [1-51]
+(string) $string                          , z-base-32 symbols, lenght: 1-51
 (string) $leading_character , default '1' , '1'/'3'
-(string) $filling_character , default '1' , z-base-32 symbols [1]
+(string) $filling_character , default '1' , z-base-32 symbols, lenght: 1
 </pre>
 <pre>
 Return:
@@ -250,7 +250,7 @@ NanoTool::string2burn($string);
 ```
 Specifying leading character and filling character
 ```php
-NanoTool::string2burn($string, '3', '9');
+NanoTool::string2burn($string, $leading_character, $filling_character);
 ```
 
 ### keys()
