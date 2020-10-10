@@ -50,7 +50,7 @@ $options
 ]
 </pre>
 ```php
-$nanows = new MikeRow\Bandano\NanoWS($protocol, $hostname, $port, $url, $options);
+$nanows = new MikeRow\NanoPHP\NanoWS($protocol, $hostname, $port, $url, $options);
 ```
 
 ### open()
