@@ -35,6 +35,8 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 - [Build send block](#build-send-block)
 - [Build change block](#build-change-block)
 
+<br/>
+
 ---
 
 <br/>
@@ -56,6 +58,8 @@ Arguments:
 ```php
 $nanoblock = new MikeRow\NanoPHP\NanoBlock($owner_private_key);
 ```
+
+<br/>
 
 ---
 
