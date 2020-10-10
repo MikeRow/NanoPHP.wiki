@@ -9,7 +9,7 @@
 composer require mikerow/nanophp
 </pre>
 
-<br/>
+---
 
 ## Update
 
