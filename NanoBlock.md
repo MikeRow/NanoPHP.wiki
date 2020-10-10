@@ -57,6 +57,8 @@ Arguments:
 $nanoblock = new MikeRow\NanoPHP\NanoBlock($owner_private_key);
 ```
 
+---
+
 <br/>
 
 ## Usage
@@ -176,6 +178,8 @@ Return:
 $nanoblock->change($representative);
 ```
 
+---
+
 <br/>
 
 ## Properties
@@ -199,6 +203,8 @@ Return:
 ```php
 $nanoblock->blockId
 ```
+
+---
 
 <br/>
 
