@@ -68,7 +68,7 @@ Class for node-independent Nano functions
 require 'path/to/vendor/autoload.php';
 ```
 ```php
-use MikeRow\Bandano\NanoTool;
+use MikeRow\NanoPHP\NanoTool;
 ```
 
 <br/>
