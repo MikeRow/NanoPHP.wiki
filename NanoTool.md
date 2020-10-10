@@ -1,7 +1,5 @@
 Class for node-independent Nano functions
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -60,8 +58,6 @@ Class for node-independent Nano functions
 
 ---
 
-<br/>
-
 ## Configuration
 
 ```php
@@ -71,7 +67,7 @@ require 'path/to/vendor/autoload.php';
 use MikeRow\NanoPHP\NanoTool;
 ```
 
-<br/>
+---
 
 ## Usage
 
@@ -523,7 +519,7 @@ if ok    (bool) true
 NanoTool::validWork($hash, $difficulty, $work);
 ```
 
-<br/>
+---
 
 ## Examples
 
