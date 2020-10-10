@@ -48,7 +48,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc = new MikeRow\Bandano\NanoRPC($protocol, $hostname, $port, $url, $options);
+$nanorpc = new MikeRow\NanoPHP\NanoRPC($protocol, $hostname, $port, $url, $options);
 ```
 
 ### setNanoApi()
