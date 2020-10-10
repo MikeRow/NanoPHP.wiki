@@ -232,13 +232,17 @@ NanoTool::private2public($private_key);
 ### string2burn()
 > get burning account from string
 
+> ⚠️ Funds sent to burning account are not recoverable
+
 > ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
+
+> ℹ️ String is limited to 51 characters
 
 <pre>
 Arguments:
-(z-base-32_string) $string                          , lenght: 1-51
-(string)           $leading_character , default '1' , '1'/'3'
-(z-base-32_string) $filling_character , default '1' , lenght: 1
+(string) $string                          , format at https://en.wikipedia.org/wiki/Base32#z-base-32
+(string) $leading_character , default '1' , '1'/'3'
+(string) $filling_character , default '1' , format at https://en.wikipedia.org/wiki/Base32#z-base-32
 </pre>
 <pre>
 Return:
