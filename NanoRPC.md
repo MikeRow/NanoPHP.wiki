@@ -2,8 +2,6 @@ Class for interfacing to Nano node RPC
 
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -27,8 +25,6 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 - [errorCode](#errorcode)
 
 ---
-
-<br/>
 
 ## Configuration
 
@@ -79,7 +75,7 @@ Arguments:
 $nanorpc->setNanoApiKey($nano_api_key);
 ```
 		
-<br/>
+---
 	
 ## Usage
 
@@ -108,7 +104,7 @@ Using Nano API version `2`
 $nanorpc->AccountWeight(['account' => $account]);
 ```
 
-<br/>
+---
 
 ## Properties
 
