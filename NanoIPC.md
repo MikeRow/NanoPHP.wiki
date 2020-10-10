@@ -2,8 +2,6 @@ Class for interfacing to Nano node IPC
 
 Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-integration/
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -11,11 +9,11 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 - [__construct()](#__construct)
 - [setNanoEncoding()](#setNanoEncoding)
 - [setNanoApiKey()](#setNanoApiKey)
-- [open()](#open)
-- [close()](#close)
 
 [**Usage**](#usage)
 
+- [open()](#open)
+- [close()](#close)
 - [__call()](#__call)
 
 [**Properties**](#properties)
@@ -28,8 +26,6 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 - [errorCode](#errorcode)
 
 ---
-
-<br/>
 
 ## Configuration
 
@@ -107,6 +103,10 @@ Arguments:
 $nanoipc->setNanoApiKey($nano_api_key);
 ```
 
+---
+
+## Usage
+
 ### open()
 > open transport connection
 <pre>
@@ -123,10 +123,6 @@ $nanoipc->open();
 ```php
 $nanoipc->close();
 ```
-
-<br/>
-	
-## Usage
 
 ### __call()
 > method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
@@ -153,7 +149,7 @@ Using Nano encoding `1` `2`
 $nanoipc->account_weight(['account' => $account]);
 ```
 
-<br/>
+---
 
 ## Properties
 
