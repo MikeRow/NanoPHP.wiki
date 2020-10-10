@@ -236,13 +236,11 @@ NanoTool::private2public($private_key);
 
 > ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
-> ℹ️ String is limited to 51 characters
-
 <pre>
 Arguments:
-(string) $string                          , format at https://en.wikipedia.org/wiki/Base32#z-base-32
-(char)   $leading_character , default '1' , '1'/'3'
-(char)   $filling_character , default '1' , format at https://en.wikipedia.org/wiki/Base32#z-base-32
+(z-base-32_string) [1-51] $string
+(char)             [1]    $leading_character , default '1' , '1'/'3'
+(z-base-32_char)   [1]    $filling_character , default '1'
 </pre>
 <pre>
 Return:
