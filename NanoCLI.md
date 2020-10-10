@@ -38,7 +38,7 @@ Arguments:
 </pre>
 
 ```php
-$nanocli = new MikeRow\Bandano\NanoCLI($path_to_app);
+$nanocli = new MikeRow\NanoPHP\NanoCLI($path_to_app);
 ```
 
 <br/>
