@@ -41,6 +41,8 @@ Arguments:
 $nanocli = new MikeRow\NanoPHP\NanoCLI($path_to_app);
 ```
 
+---
+
 <br/>
 
 ## Usage
@@ -60,6 +62,8 @@ if ok    (array) response
 ```php
 $nanocli->account_key(['account' => $account]);
 ```
+
+---
 
 <br/>
 
