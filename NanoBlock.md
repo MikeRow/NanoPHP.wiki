@@ -2,8 +2,6 @@ Class for building Nano blocks
 
 Read detailed blocks documentation at https://docs.nano.org/integration-guides/the-basics/#blocks-specifications
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -35,11 +33,7 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 - [Build send block](#build-send-block)
 - [Build change block](#build-change-block)
 
-<br/>
-
 ---
-
-<br/>
 
 ## Configuration
 
@@ -59,11 +53,7 @@ Arguments:
 $nanoblock = new MikeRow\NanoPHP\NanoBlock($owner_private_key);
 ```
 
-<br/>
-
 ---
-
-<br/>
 
 ## Usage
 
@@ -184,8 +174,6 @@ $nanoblock->change($representative);
 
 ---
 
-<br/>
-
 ## Properties
 
 ### block
@@ -209,8 +197,6 @@ $nanoblock->blockId
 ```
 
 ---
-
-<br/>
 
 ## Examples
 
