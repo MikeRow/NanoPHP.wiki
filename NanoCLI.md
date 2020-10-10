@@ -2,8 +2,6 @@ Class for interfacing to Nano node CLI
 
 Read detailed CLI documentation at https://docs.nano.org/commands/command-line-interface/
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -21,8 +19,6 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 - [error](#error)
 
 ---
-
-<br/>
 
 ## Configuration
 
@@ -43,8 +39,6 @@ $nanocli = new MikeRow\NanoPHP\NanoCLI($path_to_app);
 
 ---
 
-<br/>
-
 ## Usage
 
 ### __call()
@@ -64,8 +58,6 @@ $nanocli->account_key(['account' => $account]);
 ```
 
 ---
-
-<br/>
 
 ## Properties
 
