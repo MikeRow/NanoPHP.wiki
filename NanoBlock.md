@@ -46,11 +46,11 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(hex_string) $owner_private_key
+(hex_string) owner private key
 </pre>
 
 ```php
-$nanoblock = new MikeRow\NanoPHP\NanoBlock($owner_private_key);
+$nanoblock = new MikeRow\NanoPHP\NanoBlock('84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7');
 ```
 
 ---
@@ -64,12 +64,12 @@ $nanoblock = new MikeRow\NanoPHP\NanoBlock($owner_private_key);
 
 <pre>
 Arguments:
-(hex_string) $previous_block_id
-(array)      $previous_block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
+(hex_string) previous_block Id
+(array)      previous_block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
-$nanoblock->setPrev($previous_block_id, $previous_block);
+$nanoblock->setPrev('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', $previous_block);
 ```
 
 ### autoPrev()
@@ -79,11 +79,11 @@ $nanoblock->setPrev($previous_block_id, $previous_block);
 
 <pre>
 Arguments:
-(bool) $auto
+(bool) automatic previous block
 </pre>
 
 ```php
-$nanoblock->autoPrev($auto);
+$nanoblock->autoPrev(true);
 ```
 
 ### setWork()
@@ -93,20 +93,20 @@ $nanoblock->autoPrev($auto);
 
 <pre>
 Arguments:
-(hex_string) $work
+(hex_string) work
 </pre>
 
 ```php
-$nanoblock->setWork($work);
+$nanoblock->setWork('3d91e2a1126643bd');
 ```
 
 ### open()
 > build open block
 <pre>
 Arguments:
-(hex_string) $pairing_block_id
-(string)     $received_amount
-(string)     $representative
+(hex_string) pairing block Id
+(string)     receiving raw amount
+(string)     representative
 </pre>
 <pre>
 Return:
@@ -114,16 +114,16 @@ Return:
 </pre>
 
 ```php
-$nanoblock->open($pairing_block_id, $received_amount, $representative);
+$nanoblock->open('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000', 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 
 ### receive()
 > build receive block
 <pre>
 Arguments:
-(hex_string) $pairing_block_id
-(string)     $received_amount
-(string)     $representative   , default setPrev()
+(hex_string) pairing block Id
+(string)     receiving raw amount
+(string)     representative , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -131,19 +131,19 @@ Return:
 </pre>
 
 ```php
-$nanoblock->receive($pairing_block_id, $received_amount);
+$nanoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000');
 ```
 ```php
-$nanoblock->receive($pairing_block_id, $received_amount, $representative);
+$nanoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000', 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 
 ### send()
 > build send block
 <pre>
 Arguments:
-(string) $destination
-(string) $sending_amount
-(string) $representative , default setPrev()
+(string) destination
+(string) sending raw amount
+(string) representative , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -151,17 +151,17 @@ Return:
 </pre>
 
 ```php
-$nanoblock->send($destination, $sending_amount);
+$nanoblock->send('nano_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg', '1000000000000000000000');
 ```
 ```php
-$nanoblock->send($destination, $sending_amount, $representative);
+$nanoblock->send('nano_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg', '1000000000000000000000', 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 
 ### change()
 > build change block
 <pre>
 Arguments:
-(string) $representative
+(string) representative
 </pre>
 <pre>
 Return:
@@ -169,7 +169,7 @@ Return:
 </pre>
 
 ```php
-$nanoblock->change($representative);
+$nanoblock->change('nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 
 ---
