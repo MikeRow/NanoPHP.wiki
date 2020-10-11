@@ -56,6 +56,9 @@ options:
     'context' => (array) context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
+```php
+$nanoipc = new MikeRow\NanoPHP\NanoIPC('unix', $parameters, $options);
+```
 If set transport type `'tcp'`
 <pre>
 parameters:
@@ -72,7 +75,7 @@ options:
 ]
 </pre>
 ```php
-$nanoipc = new MikeRow\NanoPHP\NanoIPC('unix', $parameters, $options);
+$nanoipc = new MikeRow\NanoPHP\NanoIPC('tcp', $parameters, $options);
 ```
 
 ### setNanoEncoding()
