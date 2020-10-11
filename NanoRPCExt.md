@@ -80,7 +80,7 @@ Return:
 </pre>
 
 ```php
-$nanorpcext->wallet_sweep(['wallet' => $wallet, 'destination' => $destination, 'sort' => $sort]);
+$nanorpcext->wallet_sweep(['wallet' => '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', 'destination' => 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw', 'sort' => 'desc']);
 ```
 
 ### wallet_send()
@@ -110,7 +110,7 @@ Return:
 </pre>
 
 ```php
-$nanorpcext->wallet_send(['wallet' => $wallet, 'destination' => $destination, 'amount' => $sending_amount, 'sort' => $sort]);
+$nanorpcext->wallet_send(['wallet' => '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', 'destination' => 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw', 'amount' => '1000000000000000000000', 'sort' => 'desc']);
 ```
 
 ### wallet_weight()
@@ -135,7 +135,7 @@ Return:
 </pre>
 
 ```php
-$nanorpcext->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
+$nanorpcext->wallet_weight(['wallet' => '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', 'sort' => 'desc']);
 ```
 
 ---
