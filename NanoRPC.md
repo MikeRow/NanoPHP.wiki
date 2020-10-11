@@ -95,13 +95,13 @@ if ok    (array) response
 If set Nano API version `1`
 
 ```php
-$nanorpc->account_weight(['account' => $account]);
+$nanorpc->account_weight(['account' => 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 If set Nano API version `2`
 
 ```php
-$nanorpc->AccountWeight(['account' => $account]);
+$nanorpc->AccountWeight(['account' => 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 ---
