@@ -143,13 +143,13 @@ if ok    (array) response
 If set Nano encoding `3` `4`
 
 ```php
-$nanoipc->AccountWeight(['account' => $account]);
+$nanoipc->AccountWeight(['account' => 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 If set Nano encoding `1` `2`
 
 ```php
-$nanoipc->account_weight(['account' => $account]);
+$nanoipc->account_weight(['account' => 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 ---
