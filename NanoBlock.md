@@ -46,7 +46,7 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(hex_string) owner private key
+(string) owner private key
 </pre>
 
 ```php
@@ -133,6 +133,7 @@ Return:
 ```php
 $nanoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000');
 ```
+Change representative
 ```php
 $nanoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000', 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
@@ -153,6 +154,7 @@ Return:
 ```php
 $nanoblock->send('nano_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg', '1000000000000000000000');
 ```
+Change representative
 ```php
 $nanoblock->send('nano_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg', '1000000000000000000000', 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
