@@ -36,15 +36,15 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoRPCExt object
 <pre>
 Arguments:
-(string) $protocol , default 'http' , 'http'/'https'
-(string) $hostname , default 'localhost'
-(int)    $port     , default 7076
-(string) $url      , default null
-(array)  $options  , default null   , format at https://www.php.net/manual/en/function.curl-setopt.php
+(string) protocol , default 'http'      , 'http'/'https'
+(string) hostname , default 'localhost'
+   (int) port     , default 7076
+(string) url      , default null
+ (array) options  , default null        , format at https://www.php.net/manual/en/function.curl-setopt.php
 </pre>
 
 ```php
-$nanorpcext = new MikeRow\NanoPHP\NanoRPCExt($protocol, $hostname, $port, $url, $options);
+$nanorpcext = new MikeRow\NanoPHP\NanoRPCExt('http', 'localhost', 7076);
 ```
 
 ---
@@ -59,9 +59,9 @@ $nanorpcext = new MikeRow\NanoPHP\NanoRPCExt($protocol, $hostname, $port, $url, 
 <pre>
 Arguments:
 [
-    'wallet'      => (hex_string) $wallet
-    'destination' => (string)     $destination
-    'sort'        => (string)     $sort        , default 'list' , 'desc'/'asc'/'list'
+    'wallet'      => (string) wallet Id
+    'destination' => (string) destination
+    'sort'        => (string) sort        , default 'list' , 'desc'/'asc'/'list'
 ]
 </pre>
 <pre>
@@ -71,8 +71,8 @@ Return:
     [
         (string) source account =>
         [
-            'block'  => (hex_string) source block_id
-            'amount' => (string)     sent amount
+            'block'  => (string) source block Id
+            'amount' => (string) sent raw amount
         ]
         ...
     ]
@@ -88,10 +88,10 @@ $nanorpcext->wallet_sweep(['wallet' => $wallet, 'destination' => $destination, '
 <pre>
 Arguments:
 [
-    'wallet'      => (hex_string) $wallet
-    'destination' => (string)     $destination
-    'amount'      => (string)     $sending_amount
-    'sort'        => (string)     $sort           , default 'list' , 'desc'/'asc'/'list'
+    'wallet'      => (string) wallet Id
+    'destination' => (string) destination
+    'amount'      => (string) sending raw amount
+    'sort'        => (string) sort               , default 'list' , 'desc'/'asc'/'list'
 ]
 </pre>
 <pre>
@@ -101,8 +101,8 @@ Return:
     [
         (string) source account =>
         [
-            'block'  => (hex_string) source block_id
-            'amount' => (string)     sent amount
+            'block'  => (string) source block Id
+            'amount' => (string) sent raw amount
         ]
         ...
     ]
@@ -118,8 +118,8 @@ $nanorpcext->wallet_send(['wallet' => $wallet, 'destination' => $destination, 'a
 <pre>
 Arguments:
 [
-    'wallet' => (hex_string) $wallet
-    'sort'   => (string)     $sort   , default 'list' , 'desc'/'asc'/'list'
+    'wallet' => (string) wallet Id
+    'sort'   => (string) sort      , default 'list' , 'desc'/'asc'/'list'
 ]
 </pre>
 <pre>
