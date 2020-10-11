@@ -7,8 +7,8 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setNanoEncoding()](#setNanoEncoding)
-- [setNanoApiKey()](#setNanoApiKey)
+- [setNanoEncoding()](#setnanoencoding)
+- [setNanoApiKey()](#setnanoapikey)
 
 [**Usage**](#usage)
 
@@ -38,41 +38,41 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(string) $transport_type , 'unix'/'tcp'
-(array)  $parameters     , default null
-(array)  $options        , default null
+(string) transport type , 'unix'/'tcp'
+(array)  parameters     , default null
+(array)  options        , default null
 </pre>
+If set transport type `'unix'`
 <pre>
-if $transport_type == 'unix'
-
-$parameters
+parameters:
 [
-    (string) $path_to_socket , default '/tmp/nano'
+    (string) path to socket , default '/tmp/nano'
 ]
-$options
+
+options:
 [
-    'timeout' => (float) $timeout , default 15
-    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
-    'context' => (array) $context , default null                  , format at https://www.php.net/manual/en/context.php
+    'timeout' => (float) timeout , default 15
+    'flags'   =>   (int) flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
+    'context' => (array) context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
+If set transport type `'tcp'`
 <pre>
-if $transport_type == 'tcp'
-
-$parameters
+parameters:
 [
-    (string) $hostname , default 'localhost'
-    (int)    $port     , default 7077
+    (string) hostname , default 'localhost'
+    (int)    port     , default 7077
 ]
-$options
+
+options:
 [
-    'timeout' => (float) $timeout , default 15
-    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
-    'context' => (array) $context , default null                  , format at https://www.php.net/manual/en/context.php
+    'timeout' => (float) timeout , default 15
+    'flags'   =>   (int) flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
+    'context' => (array) context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
 ```php
-$nanoipc = new MikeRow\NanoPHP\NanoIPC($transport_type, $parameters, $options);
+$nanoipc = new MikeRow\NanoPHP\NanoIPC('unix', $parameters, $options);
 ```
 
 ### setNanoEncoding()
@@ -82,11 +82,11 @@ $nanoipc = new MikeRow\NanoPHP\NanoIPC($transport_type, $parameters, $options);
 
 <pre>
 Arguments:
-(int) $nano_encoding, 1/2/3/4
+(int) Nano encoding, 1/2/3/4
 </pre>
 
 ```php
-$nanoipc->setNanoEncoding($nano_encoding);
+$nanoipc->setBananoEncoding(3);
 ```
 
 ### setNanoApiKey()
@@ -96,15 +96,15 @@ $nanoipc->setNanoEncoding($nano_encoding);
 
 <pre>
 Arguments:
-(string) $nano_api_key
+(string) Nano API key
 </pre>
 
 ```php
-$nanoipc->setNanoApiKey($nano_api_key);
+$nanoipc->setBananoApiKey('sKD62gVbakBcDuf');
 ```
 
 ---
-
+	
 ## Usage
 
 ### open()
@@ -129,7 +129,7 @@ $nanoipc->close();
 
 <pre>
 Arguments:
-(array) $arguments
+(array) arguments
 </pre>
 <pre>
 Return:
@@ -137,13 +137,13 @@ if error (bool)  false
 if ok    (array) response
 </pre>
 
-Using Nano encoding `3` `4`
+If set Nano encoding `3` `4`
 
 ```php
 $nanoipc->AccountWeight(['account' => $account]);
 ```
 
-Using Nano encoding `1` `2`
+If set Nano encoding `1` `2`
 
 ```php
 $nanoipc->account_weight(['account' => $account]);
@@ -212,7 +212,7 @@ $nanoipc->error
 ### errorCode
 > last node error code
 
-> ⚠️ Available only for Nano encoding `3` `4`
+> ⚠️ Available only for Banano encoding `3` `4`
 
 <pre>
 Return:
