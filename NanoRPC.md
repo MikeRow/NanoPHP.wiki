@@ -36,15 +36,15 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoRPC object
 <pre>
 Arguments:
-(string) $protocol , default 'http' , 'http'/'https'
-(string) $hostname , default 'localhost'
-(int)    $port     , default 7076
-(string) $url      , default null
-(array)  $options  , default null   , format at https://www.php.net/manual/en/function.curl-setopt.php
+(string) protocol , default 'http'      , 'http'/'https'
+(string) hostname , default 'localhost'
+   (int) port     , default 7076
+(string) url      , default null
+ (array) options  , default null        , format at https://www.php.net/manual/en/function.curl-setopt.php
 </pre>
 
 ```php
-$nanorpc = new MikeRow\NanoPHP\NanoRPC($protocol, $hostname, $port, $url, $options);
+$nanorpc = new MikeRow\NanoPHP\NanoRPC('http', 'localhost', 7076);
 ```
 
 ### setNanoApi()
@@ -54,11 +54,11 @@ $nanorpc = new MikeRow\NanoPHP\NanoRPC($protocol, $hostname, $port, $url, $optio
 
 <pre>
 Arguments:
-(int) $nano_api_version , 1/2
+(int) Nano API version , 1/2
 </pre>
 
 ```php
-$nanorpc->setNanoApi($nano_api_version);
+$nanorpc->setNanoApi(2);
 ```
 
 ### setNanoApiKey()
@@ -68,11 +68,11 @@ $nanorpc->setNanoApi($nano_api_version);
 
 <pre>
 Arguments:
-(string) $nano_api_key
+(string) Nano API key
 </pre>
 
 ```php
-$nanorpc->setNanoApiKey($nano_api_key);
+$nanorpc->setNanoApiKey('sKD62gVbakBcDuf');
 ```
 		
 ---
@@ -88,7 +88,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-if error (bool)  false
+if error  (bool) false
 if ok    (array) response
 </pre>
 
