@@ -92,13 +92,13 @@ if error  (bool) false
 if ok    (array) response
 </pre>
 
-Using Nano API version `1`
+If set Nano API version `1`
 
 ```php
 $nanorpc->account_weight(['account' => $account]);
 ```
 
-Using Nano API version `2`
+If set Nano API version `2`
 
 ```php
 $nanorpc->AccountWeight(['account' => $account]);
