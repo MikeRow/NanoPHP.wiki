@@ -49,7 +49,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-if error (bool)  false
+if error  (bool) false
 if ok    (array) response
 </pre>
 	
