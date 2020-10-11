@@ -54,7 +54,7 @@ if ok    (array) response
 </pre>
 	
 ```php
-$nanocli->account_key(['account' => $account]);
+$nanocli->account_key(['account' => 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 ---
