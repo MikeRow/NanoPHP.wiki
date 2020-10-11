@@ -64,8 +64,8 @@ $nanoblock = new MikeRow\NanoPHP\NanoBlock('84F476FDD2A39EEBAD8EA472AF84606D2886
 
 <pre>
 Arguments:
-(hex_string) previous_block Id
-(array)      previous_block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
+(string) previous_block Id
+ (array) previous_block    , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
@@ -93,7 +93,7 @@ $nanoblock->autoPrev(true);
 
 <pre>
 Arguments:
-(hex_string) work
+(string) work
 </pre>
 
 ```php
@@ -104,9 +104,9 @@ $nanoblock->setWork('3d91e2a1126643bd');
 > build open block
 <pre>
 Arguments:
-(hex_string) pairing block Id
-(string)     receiving raw amount
-(string)     representative
+(string) pairing block Id
+(string) receiving raw amount
+(string) representative
 </pre>
 <pre>
 Return:
@@ -121,9 +121,9 @@ $nanoblock->open('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F8
 > build receive block
 <pre>
 Arguments:
-(hex_string) pairing block Id
-(string)     receiving raw amount
-(string)     representative , default setPrev() one
+(string) pairing block Id
+(string) receiving raw amount
+(string) representative       , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -143,7 +143,7 @@ $nanoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D5
 Arguments:
 (string) destination
 (string) sending raw amount
-(string) representative , default setPrev() one
+(string) representative     , default setPrev() one
 </pre>
 <pre>
 Return:
