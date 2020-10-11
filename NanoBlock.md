@@ -110,7 +110,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) built block
+(array) built block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
@@ -127,7 +127,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) built block
+(array) built block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
@@ -148,7 +148,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) built block
+(array) built block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
@@ -167,7 +167,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) built block
+(array) built block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
@@ -182,7 +182,7 @@ $nanoblock->change('nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp
 > last built block
 <pre>
 Return:
-(array) block
+(array) block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 ```php
 $nanoblock->block
