@@ -30,11 +30,11 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoCLI object
 <pre>
 Arguments:
-(string) $path_to_app , default '/home/nano/nano_node'
+(string) path to app , default '/home/nano/nano_node'
 </pre>
 
 ```php
-$nanocli = new MikeRow\NanoPHP\NanoCLI($path_to_app);
+$nanocli = new MikeRow\NanoPHP\NanoCLI('/home/nano/nano_node');
 ```
 
 ---
@@ -45,7 +45,7 @@ $nanocli = new MikeRow\NanoPHP\NanoCLI($path_to_app);
 > method as command: [commands list](https://docs.nano.org/commands/command-line-interface/)
 <pre>
 Arguments:
-(array) $arguments
+(array) arguments
 </pre>
 <pre>
 Return:
