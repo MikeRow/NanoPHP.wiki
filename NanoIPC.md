@@ -86,7 +86,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoipc->setBananoEncoding(3);
+$nanoipc->setNanoEncoding(3);
 ```
 
 ### setNanoApiKey()
@@ -100,7 +100,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoipc->setBananoApiKey('sKD62gVbakBcDuf');
+$nanoipc->setNanoApiKey('sKD62gVbakBcDuf');
 ```
 
 ---
@@ -212,7 +212,7 @@ $nanoipc->error
 ### errorCode
 > last node error code
 
-> ⚠️ Available only for Banano encoding `3` `4`
+> ⚠️ Available only for Nano encoding `3` `4`
 
 <pre>
 Return:
